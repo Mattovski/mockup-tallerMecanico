@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container mt-5 pt-5">
+    <!-- Cards principales -->
+    <div class="mt-4 d-flex flex-column gap-3">
+
+        <!-- Mensajes -->
+        <div class="card shadow-sm card-alta px-3 py-3 mt-3 d-flex flex-row justify-content-between align-items-center border-mensajes">
+            <span class="fw-semibold fs-5 mb-0 d-flex align-items-center" style="gap: 20px;">
+                <i class="bi bi-chat-square-text fs-3 text-secondary"></i>
+                Mensajes
+            </span>
+        </div>
+
+        <!-- Cuenta -->
+        <div class="card shadow-sm card-alta px-3 py-3 d-flex flex-row justify-content-between align-items-center border-cuenta">
+            <span class="fw-semibold fs-5 mb-0 d-flex align-items-center" style="gap: 20px;">
+                <i class="bi bi-person fs-3 text-secondary"></i>
+                Cuenta
+            </span>
+        
+        </div>
+
+        <!-- Configuración -->
+        <div class="card shadow-sm card-baja px-3 py-3 d-flex flex-row justify-content-between align-items-center border-configuracion">
+            <span class="fw-semibold fs-5 mb-0 d-flex align-items-center" style="gap: 20px;">
+                <i class="bi bi-gear fs-3 text-secondary"></i>
+                Configuración
+            </span>
+        
+        </div>
+
+        <!-- Ayuda -->
+        <div class="card shadow-sm card-baja px-3 py-3 d-flex flex-row justify-content-between align-items-center border-ayuda">
+            <span class="fw-semibold fs-5 mb-0 d-flex align-items-center" style="gap: 20px;">
+                <i class="bi bi-info-circle fs-3 text-secondary"></i>
+                Ayuda
+            </span>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+{% endblock %}

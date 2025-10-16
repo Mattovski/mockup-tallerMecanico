@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container mt-5 pt-5">
+
+  <!-- Título principal -->
+  <div class="fw-bold mb-2 mt-2 section-title">Cerca de ti</div>
+
+  <!-- Card con Google Maps -->
+  <div class="card shadow-sm mb-4" style="height: 300px; border-radius: 1rem; overflow: hidden;">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1048.0980670523365!2d-70.58911321308669!3d-33.48825865008995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662cf7b6b01057f%3A0x76d827c98329504f!2sTeramaps!5e0!3m2!1ses-419!2scl!4v1760145669294!5m2!1ses-419!2scl" 
+      width="100%" 
+      height="100%" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <!-- Sección de Actividad -->
+  <div class="fw-bold mb-2 section-title">Actividad</div>
+
+  <div class="card shadow-sm mb-4 p-3 border-listo" style="border-radius: 0.5rem; height: 120px;">
+      <div class="d-flex align-items-start mb-2">
+          <i class="bi bi-car-front-fill fs-3 me-3" style="color: #8FA31E;"></i>
+          <div>
+              <h6 class="fw-bold mb-1">Cambio de pastillas de freno</h6>
+              <small class="text-muted">Tu auto ya está listo para ser retirado a las 16:30</small>
+          </div>
+      </div>
+      <button id="btnCamino" class="btn btn-sm btnConfirmar" style="border-radius: 0.5rem; background-color: #8FA31E;">Voy en camino</button>
+  </div>
+
+
+  <!-- Sección de vistos recientemente -->
+  <div class="fw-bold mb-2 section-title">Vistos recientemente</div>
+
+  <div class="d-flex flex-column gap-3 mb-5">
+    <!-- Card 1 -->
+    <div class="card card-horizontal shadow-sm d-flex flex-row align-items-center p-2 border-anterior">
+      <i class="bi bi-clock-history fs-4 text-primary me-3"></i>
+      <div>
+        <h6 class="mb-0">Taller Mecánico Los Héroes</h6>
+        <small class="text-muted">Santiago, Chile — 10 de octubre de 2025</small>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card card-horizontal shadow-sm d-flex flex-row align-items-center p-2 border-anterior">
+      <i class="bi bi-clock-history fs-4 text-primary me-3"></i>
+      <div>
+        <h6 class="mb-0">Servicio Automotriz San Martín</h6>
+        <small class="text-muted">Santiago, Chile — 8 de octubre de 2025</small>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card card-horizontal shadow-sm d-flex flex-row align-items-center p-2 border-anterior">
+        <i class="bi bi-clock-history fs-4 text-primary me-3"></i>
+      <div>
+        <h6 class="mb-0">Taller Rápido Providencia</h6>
+        <small class="text-muted">Santiago, Chile — 5 de octubre de 2025</small>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Modal de confirmación -->
+<div class="modal fade" id="modalCamino" tabindex="-1" aria-labelledby="modalCaminoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="backdrop-filter: blur(10px); background: #F0F0F0; border-radius: 15px;">
+      <div class="modal-body text-center">
+        <i class="bi bi-check2-circle" style="font-size: 3rem; color: #8FA31E;"></i>
+        <h5 class="mt-3 fw-bold">Aviso enviado</h5>
+        <p>Se ha notificado al mecánico que estás en camino a retirar tu vehículo.</p>
+        <button type="button" class="btn w-100 mt-2 btnConfirmar" style="background-color: #8FA31E;" data-bs-dismiss="modal">Entendido</button>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  document.getElementById("btnCamino").addEventListener("click", function() {
+    const modal = new bootstrap.Modal(document.getElementById("modalCamino"));
+    modal.show();
+  });
+</script>
+{% endblock %}

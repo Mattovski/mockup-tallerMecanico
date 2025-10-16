@@ -1,0 +1,145 @@
+:root {
+    /*paleta de colores*/
+    --verde-motor: #8FA31E;
+    --rojo-vino: #B8001F;
+    --blanco-grisaceo: #F4F4F4;
+    --acero-claro: #F0F0F0;
+    --naranja-vibrante: #F7921E;
+    --hierro-mate: #8c8c85;
+    --negro-carbon: #1E1E21;
+
+    /*variables*/
+    --color-fondo-navbar: var(--blanco-grisaceo);
+    --color-elementos-navbar: var(--hierro-mate);
+}
+
+.body {
+    background-color: var(--blanco-grisaceo);
+    padding-top: 70px; 
+    padding-bottom: 70px;
+    background-color: #f8f9fa;
+}
+
+.btnConfirmar {
+    background-color: var(--verde-motor);
+    color: var(--blanco-grisaceo);
+} 
+
+.section-title {
+    color: var(--negro-carbon);
+    font-size: 1.3rem;
+}
+
+.app-title {
+    background-color: var(--blanco-grisaceo); 
+    color: var(--negro-carbon);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1031;
+    height: 2.5rem;
+}
+
+.navbar-top {
+    top: 2.5rem;
+    background-color: var(--color-fondo-navbar);
+}
+
+.navbar-bottom {
+    background-color: var(--color-fondo-navbar);
+}
+
+.search-bar {
+    font-size: 1.4rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.navbar-bottom .container-fluid {
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    height: 60px;
+}
+
+.navbar-bottom .nav-link {
+    color: var(--color-elementos-navbar);
+    text-align: center;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-bottom .nav-link.active {
+    color: black;
+}
+
+.iconInicio,
+.iconActividad,
+.iconCuenta {
+    font-size: 1.4rem;
+    width: 1.8rem;
+    height: 1.8rem;
+    line-height: 1;
+    display: block;
+}
+
+.iconCuenta {
+    font-size: 1.7rem;
+}
+
+.border-proceso {
+    border-left: 5px solid #f4c542;
+}
+
+.border-preparando {
+    border-left: 5px solid #b0b0b0;
+}
+
+.border-listo {
+    border-left: 5px solid #8FA31E;
+}
+
+.border-anterior {
+    border-left: 5px solid #d4d4d4;
+}
+
+.border-mensajes {
+    border-left: 5px solid #4A90E2;
+}
+
+.border-cuenta {
+    border-left: 5px solid #C06C84;
+}
+
+.border-configuracion {
+    border-left: 5px solid #F7921E;
+}
+
+.border-ayuda {
+    border-left: 5px solid #8FA31E;
+}
+
+.card {
+    border-radius: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.badge-premium {
+    background-color: #F7921E;
+    color: #F4F4F4;
+    font-weight: 600;
+    border-radius: 1rem;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+}
+
+.card-alta {
+    height: 90px;
+}
+
+.card-baja {
+    height: 50px;
+}
